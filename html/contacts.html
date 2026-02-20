@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="контакты Everwhite, как добраться, адрес курорта, телефоны">
+    <meta name="description" content="Контактная информация горнолыжного курорта Everwhite. Адрес, телефоны, почта, схема проезда.">
+    <title>Контакты - Everwhite</title>
+    <link rel="stylesheet" href="../css/style.css">
+
+    <script type="module">
+        import { initializeSite } from '../js/main.mjs';
+        document.addEventListener('DOMContentLoaded', initializeSite);
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Open+Sans:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+<header class="header">
+    <nav>
+        <div class="logo">Everwhite</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="trails.html">Склоны</a></li>
+            <li><a href="hotels.html">Отели</a></li>
+            <li><a href="clothes.html">Магазин</a></li>
+            <li><a href="spa.html">Spa</a></li>
+            <li><a href="rental.html">Прокат</a></li>
+            <li><a href="restaurants.html">Рестораны</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="hero">
+        <div>
+            <h1>Контакты</h1>
+            <p>Свяжитесь с нами любым удобным способом</p>
+            <button class="btn">Написать сообщение</button>
+        </div>
+    </section>
+
+    <section class="services">
+        <div>
+            <h2 class="section-title">Контактная информация</h2>
+            <div class="contact-info">
+                <address>
+                    <h3>Адрес курорта:</h3>
+                    <p>Горный массив "Белый",<br>
+                        Краснодарский край, Россия</p>
+
+                    <h3>Телефоны:</h3>
+                    <p>Единый номер: <a href="tel:+78000000000">+7 (800) 000-00-00</a></p>
+                    <p>Бронирование отелей: <a href="tel:+78000000001">+7 (800) 000-00-01</a></p>
+                    <p>Прокат оборудования: <a href="tel:+78000000002">+7 (800) 000-00-02</a></p>
+
+                    <h3>Электронная почта:</h3>
+                    <p>Общие вопросы: <a href="mailto:info@everwhite.ru">info@everwhite.ru</a></p>
+                    <p>Бронирование: <a href="mailto:booking@everwhite.ru">booking@everwhite.ru</a></p>
+                    <p>Сотрудничество: <a href="mailto:partners@everwhite.ru">partners@everwhite.ru</a></p>
+                </address>
+            </div>
+        </div>
+    </section>
+
+    <section class="trails">
+        <div>
+            <h2 class="section-title">Как добраться</h2>
+            <article class="trail-card">
+                <h3>На автомобиле</h3>
+                <p>Из Краснодара по трассе М-4 "Дон", затем по горной дороге А-159. Время в пути: ~3 часа.</p>
+            </article>
+            <article class="trail-card">
+                <h3>На трансфере</h3>
+                <p>Организованный трансфер от аэропорта Сочи и железнодорожного вокзала Краснодара.</p>
+            </article>
+            <article class="trail-card">
+                <h3>Общественным транспортом</h3>
+                <p>Автобусы от автовокзала Краснодара до остановки "Горный массив Белый".</p>
+            </article>
+        </div>
+    </section>
+
+    <section class="about">
+        <div>
+            <h2 class="section-title">Режим работы</h2>
+            <div class="about-text">
+                <p><strong>Курорт работает:</strong> ежедневно с 08:00 до 22:00</p>
+                <p><strong>Подъемники:</strong> 09:00 - 18:00 (в зависимости от погодных условий)</p>
+                <p><strong>Кассы:</strong> 08:00 - 19:00</p>
+                <p><strong>Прокат оборудования:</strong> 08:00 - 20:00</p>
+                <p><strong>Рестораны:</strong> 09:00 - 23:00</p>
+                <p><strong>Spa-комплекс:</strong> 10:00 - 22:00</p>
+            </div>
+        </div>
+    </section>
+
+    <div id="vue-reviews-app"></div>
+</main>
+
+<footer id="contacts">
+    <div class="footer-content">
+        <div class="contact-info">
+            <h3>Контакты</h3>
+            <address>
+                Горный массив "Белый"<br>
+                <p>Телефон: <a href="tel:+78000000000">+7 (800) 000-00-00</a></p>
+                <p>Почта: <a href="mailto:info@everwhite.ru">info@everwhite.ru</a></p>
+            </address>
+        </div>
+        <div class="social-links">
+            <h3>Мы в соцсетях</h3>
+            <ul>
+                <li>Rutube</li>
+                <li>YouTube</li>
+            </ul>
+        </div>
+    </div>
+    <p>&copy; 2025 Горнолыжный курорт Everwhite. Все права защищены.</p>
+</footer>
+
+
+<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+
+<script type="module" src="../js/vue/reviews-app.mjs"></script>
+</body>
+</html>

@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="горнолыжный курорт, Everwhite, катание на лыжах, сноуборд, спа, прокат оборудования, горные отели, рестораны, трассы">
+    <meta name="description" content="Everwhite - премиальный горнолыжный курорт с спа-комплексом, прокатом оборудования и отелями.">
+    <title>Everwhite - горнолыжный курорт</title>
+    <link rel="stylesheet" href="../css/style.css">
+
+
+    <script type="module">
+        import { initializeSite } from '../js/main.mjs';
+        document.addEventListener('DOMContentLoaded', initializeSite);
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Open+Sans:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+<header class="header">
+    <nav>
+        <div class="logo">Everwhite</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="trails.html">Склоны</a></li>
+            <li><a href="hotels.html">Отели</a></li>
+            <li><a href="clothes.html">Магазин</a></li>
+            <li><a href="spa.html">Spa</a></li>
+            <li><a href="rental.html">Прокат</a></li>
+            <li><a href="restaurants.html">Рестораны</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="hero">
+        <div>
+            <h1>Welcome to Everwhite!</h1>
+            <p>Премиальный горнолыжный курорт</p>
+            <button class="btn">Забронировать отдых</button>
+        </div>
+    </section>
+
+    <section class="services">
+        <div>
+            <h2 class="section-title">Наши услуги</h2>
+            <ol class="services-list">
+                <li><strong>Spa</strong> - бассейны, сауны, массаж и wellness-процедуры</li>
+                <li><strong>Прокат оборудования</strong> - лыжи, сноуборды и экипировка</li>
+                <li><strong>Наш мерч</strong> - профессиональная одежда от ведущих брендов</li>
+                <li><strong>Отели</strong> - 5 роскошных отелей разной категории</li>
+                <li><strong>Рестораны</strong> - гастрономические шедевры и традиционная кухня</li>
+                <li><strong>Склоны</strong> - 50 км подготовленных трасс разной сложности</li>
+            </ol>
+
+            <p>Дополнительные услуги, включенные в стоимость проживания:</p>
+            <ul class="additional-services">
+                <li>Бесплатный трансфер от подъемников</li>
+                <li>Услуги инструктора для начинающих</li>
+                <li>Детский клуб и анимация</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="about">
+        <div>
+            <h2 class="section-title">О курорте Everwhite</h2>
+            <div class="about-text">
+                <p>Курорт Everwhite был открыт в 2023 году и быстро стал одним из самых популярных горнолыжных направлений. Мы сочетаем современные технологии с безупречным сервисом.</p>
+                <p>Мы гарантируем, что за <strong>качественным отдыхом</strong> не обязательно ехать в Альпы - в Everwhite вас ждут <em>профессионально</em> подготовленные трассы и европейский уровень сервиса. Наш курорт подходит как для опытных спортсменов, так и для начинающих.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="code-example">
+        <div>
+            <h3>Технологии управления курортом</h3>
+            <p>Проверка трасс на безопасность:</p>
+            <pre><code>function checkSlopeSafety(slope) {
+    const conditions = slope.weatherConditions;
+
+    if (conditions.temperature < -20) {
+        return 'Закрыто: слишком низкая температура';
+    }
+    if (conditions.visibility < 100) {
+        return 'Закрыто: плохая видимость';
+    }
+    if (conditions.windSpeed > 15) {
+        return 'Ограничение: сильный ветер';
+    }
+
+    return 'Открыто: условия идеальные';
+}
+
+const blackSlope = {
+    name: 'Black Bear',
+    weatherConditions: {
+        temperature: -5,
+        visibility: 500,
+        windSpeed: 8
+    }
+};
+console.log(checkSlopeSafety(blackSlope));</code></pre>
+        </div>
+    </section>
+
+    <section id="clothes" class="Clothes">
+        <div>
+            <h2 class="section-title">Наш мерч</h2>
+            <div class="clothes-card">
+                <div class="about-text">
+                    <blockquote>
+                        "Открыли сезон курток, чтобы не замерзали"
+                        <cite>— Saluki</cite>
+                    </blockquote>
+                    <div class="clothes-images">
+                        <div class="clothes-item">
+                            <img src="../images/man.jpg" alt="Мужская горнолыжная куртка">
+                            <p>Мужская куртка</p>
+                        </div>
+                        <div class="clothes-item">
+                            <img src="../images/woman.jpg" alt="Женская горнолыжная куртка">
+                            <p>Женская куртка</p>
+                        </div>
+                        <div class="clothes-item">
+                            <img src="../images/child.jpg" alt="Детская горнолыжная куртка">
+                            <p>Детская куртка</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="trails" class="trails">
+        <div>
+            <h2 class="section-title">Наши трассы</h2>
+            <article class="trail-card">
+                <h3>«Black bear» - чёрная</h3>
+                <p>Экстремальная трасса. Перепад высот <strong>850 метров</strong>, длина <ins>3.5 км</ins>.</p>
+            </article>
+            <article class="trail-card">
+                <h3>«Waterfall» - красная </h3>
+                <p>Идеальная трасса для совершенствования техники.</p>
+            </article>
+            <article class="trail-card">
+                <h3>«Snow White» - зелёная</h3>
+                <p>Пологая трасса для начинающих и семейного катания. Безопасность и комфорт гарантированы.</p>
+            </article>
+        </div>
+    </section>
+
+    <section class="gallery">
+        <div>
+            <h2 class="section-title">Галерея курорта</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="../images/mountains.jpg" alt="Горные склоны">
+                </div>
+                <div class="gallery-item">
+                    <img src="../images/hoteljpg.jpg" alt="Отели курорта">
+                </div>
+                <div class="gallery-item">
+                    <img src="../images/spa.jpg" alt="Spa-комплекс">
+                </div>
+                <div class="gallery-item">
+                    <img src="../images/rest.jpg" alt="Рестораны">
+                </div>
+                <div class="gallery-item">
+                    <img src="../images/m2.jpg" alt="Горные трассы">
+                </div>
+                <div class="gallery-item">
+                    <img src="../images/evening.jpg" alt="Вечерний курорт">
+                </div>
+                <div class="gallery-item">
+                    <img src="../images/ice.jpg" alt="Наш курорт">
+                </div>
+                <div class="gallery-item">
+                    <img src="../images/Deers.jpg" alt="Курорт">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="financials">
+        <div>
+            <h2 class="section-title">Финансовые показатели</h2>
+            <table class="financial-table">
+                <thead>
+                <tr>
+                    <th>In Millions of USD (except for per share items)</th>
+                    <th>52 weeks ending 2025-09-29</th>
+                    <th>52 weeks ending 2024-09-24</th>
+                    <th>52 weeks ending 2023-09-25</th>
+                    <th>52 weeks ending 2022-09-26</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr>
+                    <td><strong>Revenue</strong></td>
+                    <td>156,508.00</td>
+                    <td>108,249.00</td>
+                    <td>65,225.00</td>
+                    <td>42,905.00</td>
+                </tr>
+                <tr>
+                    <td><strong>Other Revenue, Total</strong></td>
+                    <td>-</td>
+                    <td>-</td>
+                    <td>-</td>
+                    <td>-</td>
+                </tr>
+                <tr>
+                    <td><strong>Total Revenue</strong></td>
+                    <td>156,508.00</td>
+                    <td>108,249.00</td>
+                    <td>65,225.00</td>
+                    <td>42,905.00</td>
+                </tr>
+                <tr>
+                    <td><strong>Cost of Revenue, Total</strong></td>
+                    <td>87,846.00</td>
+                    <td>64,431.00</td>
+                    <td>39,541.00</td>
+                    <td>25,683.00</td>
+                </tr>
+                <tr>
+                    <td><strong>Gross Profit</strong></td>
+                    <td>68,662.00</td>
+                    <td>43,818.00</td>
+                    <td>25,684.00</td>
+                    <td>17,222.00</td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+
+    <div id="vue-posts-app"></div>
+
+    <section class="news">
+        <div>
+            <h2 class="section-title">Новости курорта</h2>
+            <div class="news-grid">
+                <div class="news-card">
+                    <h3>Открытие нового подъемника</h3>
+                    <div class="news-date">15 ноября 2023</div>
+                    <p>Мы рады сообщить об открытии нового высокоскоростного подъемника на северном склоне.</p>
+                </div>
+                <div class="news-card">
+                    <h3>Новые трассы для сноубордистов</h3>
+                    <div class="news-date">8 ноября 2023</div>
+                    <p>В этом сезоне мы подготовили специальные трассы и парк для любителей сноуборда.</p>
+                </div>
+                <div class="news-card">
+                    <h3>Расширение Spa-комплекса</h3>
+                    <div class="news-date">1 ноября 2023</div>
+                    <p>Теперь наш Spa-комплекс предлагает еще больше процедур для восстановления и релаксации.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="ad-banner">
+        <h2>Специальное предложение!</h2>
+        <p>Забронируйте отдых до 31 декабря и получите скидку 20% на все услуги курорта</p>
+    </div>
+
+    <aside class="weather">
+        <div>
+            <h3>Погода на курорте</h3>
+            <p>Сегодня: -5°C, солнечно</p>
+            <p>Состояние склонов: отличное</p>
+        </div>
+    </aside>
+    <section class="reviews-section">
+        <h2 class="section-title">Отзывы гостей</h2>
+
+        <form id="reviewForm" class="review-form">
+            <div class="form-group">
+                <label for="reviewName">Имя:</label>
+                <input type="text" id="reviewName" placeholder="Ваше имя">
+                <span id="nameError" class="error-message"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="reviewEmail">Email:</label>
+                <input type="email" id="reviewEmail" placeholder="email@example.com">
+                <span id="emailError" class="error-message"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="reviewRating">Оценка:</label>
+                <select id="reviewRating">
+                    <option value="">Выберите оценку</option>
+                    <option value="1">1 ⭐</option>
+                    <option value="2">2 ⭐⭐</option>
+                    <option value="3">3 ⭐⭐⭐</option>
+                    <option value="4">4 ⭐⭐⭐⭐</option>
+                    <option value="5">5 ⭐⭐⭐⭐⭐</option>
+                </select>
+                <span id="ratingError" class="error-message"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="reviewText">Текст отзыва:</label>
+                <textarea id="reviewText" rows="4" placeholder="Ваш отзыв..."></textarea>
+                <div class="char-count">
+                    <span id="charCount">0</span>/500 символов
+                </div>
+                <span id="textError" class="error-message"></span>
+            </div>
+
+            <button type="submit" class="btn">Добавить отзыв</button>
+        </form>
+
+        <div id="reviewsContainer"></div>
+
+        <template id="reviewTemplate">
+            <article class="review-card">
+                <div class="review-header">
+                    <div>
+                        <h3 class="reviewer-name"></h3>
+                        <div class="review-meta">
+                            <span class="review-date"></span>
+                            <span class="rating-value"></span>
+                            <div class="rating-stars"></div>
+                        </div>
+                    </div>
+                    <div class="review-actions">
+                        <button class="btn-small btn-edit">Редактировать</button>
+                        <button class="btn-small btn-delete">Удалить</button>
+                    </div>
+                </div>
+                <p class="review-text"></p>
+            </article>
+        </template>
+    </section>
+
+    <section class="posts-section">
+        <h2 class="section-title">Отзывы пользователей</h2>
+
+        <div class="controls">
+            <button id="loadPostsBtn" class="btn">Загрузить отзывы</button>
+            <select id="userFilter">
+                <option value="">Все пользователи</option>
+            </select>
+        </div>
+
+        <div id="loadingIndicator" style="display: none;">
+            <div class="spinner"></div>
+            <p>Загрузка...</p>
+        </div>
+
+        <div id="errorContainer" style="display: none;"></div>
+
+        <div id="postsContainer"></div>
+
+        <template id="postTemplate">
+            <article class="post-card">
+                <div class="post-header">
+                    <img class="avatar-img" src="" alt="Аватар">
+                    <div class="user-info">
+                        <h3 class="user-name"></h3>
+                        <p class="user-email"></p>
+                    </div>
+                </div>
+                <div class="post-content">
+                    <p class="post-id"></p>
+                    <h4 class="post-title"></h4>
+                    <p class="post-content"></p>
+                    <div class="post-tags"></div>
+                </div>
+                <div class="post-actions">
+                    <button class="btn-like btn-small">
+                        ❤️ <span class="like-count">0</span>
+                    </button>
+                    <button class="btn-comments btn-small">
+                        💬 Комментарии
+                    </button>
+                </div>
+            </article>
+        </template>
+    </section>
+</main>
+
+<footer id="contacts">
+    <div class="footer-content">
+        <div class="contact-info">
+            <h3>Контакты</h3>
+            <address>
+                Горный массив "Белый"<br>
+                <p>Телефон: <a href="tel:+78000000000">+7 (800) 000-00-00</a></p>
+                <p>Почта: <a href="mailto:info@everwhite.ru">info@everwhite.ru</a></p>
+            </address>
+        </div>
+        <div class="social-links">
+            <h3>Мы в соцсетях</h3>
+            <ul>
+                <li>Rutube</li>
+                <li>YouTube</li>
+            </ul>
+        </div>
+    </div>
+    <p>&copy; 2025 Горнолыжный курорт Everwhite. Все права защищены.</p>
+</footer>
+
+<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+
+<script type="module" src="../js/vue/posts-app.mjs"></script>
+</body>
+</html>
